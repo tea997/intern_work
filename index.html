@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Report - Adarsh Pandey</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8 md:p-12 lg:p-16">
+    <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-2xl p-6 sm:p-10 lg:p-12">
+        <!-- Header Section -->
+        <header class="mb-8 text-center border-b-2 border-gray-200 pb-6">
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-blue-800 mb-2">INTERNSHIP REPORT</h1>
+            <h2 class="text-xl sm:text-2xl font-semibold text-gray-700">Adarsh Pandey</h2>
+        </header>
+
+        <!-- Personal Details Section -->
+        <section class="mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm sm:text-base">
+            <div class="flex items-center space-x-2">
+                <span class="font-semibold text-gray-600">Name:</span>
+                <span class="text-gray-800">Adarsh Pandey</span>
+            </div>
+            <div class="flex items-center space-x-2">
+                <span class="font-semibold text-gray-600">College:</span>
+                <span class="text-gray-800">National Institute of Technology, Raipur</span>
+            </div>
+            <div class="flex items-center space-x-2">
+                <span class="font-semibold text-gray-600">Branch:</span>
+                <span class="text-gray-800">B.Tech – Electronics and Communication Engineering</span>
+            </div>
+            <div class="flex items-center space-x-2">
+                <span class="font-semibold text-gray-600">Domain:</span>
+                <span class="text-gray-800">Machine Learning & Software Development</span>
+            </div>
+            <div class="flex items-center space-x-2">
+                <span class="font-semibold text-gray-600">Duration:</span>
+                <span class="text-gray-800">15th May 2025 – 15th July 2025</span>
+            </div>
+            <div class="flex items-center space-x-2">
+                <span class="font-semibold text-gray-600">Mentor:</span>
+                <span class="text-gray-800">Mridu Sahu Ma’am</span>
+            </div>
+        </section>
+
+        <!-- Acknowledgment Section -->
+        <section class="mb-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-4 border-l-4 border-blue-500 pl-3">Acknowledgment</h3>
+            <p class="text-gray-600 leading-relaxed text-sm sm:text-base">
+                I express my sincere gratitude to my internship mentor(s) and the organization for providing me with the opportunity to gain practical exposure to Machine Learning and Software Development. I am especially grateful to my mentor, Mridu Sahu Ma’am, for her constant guidance, patience, and valuable insights throughout the internship. Her mentorship helped me gain both technical expertise and confidence. I am also thankful to NIT Raipur for encouraging and supporting me in pursuing this internship.
+            </p>
+        </section>
+
+        <!-- Introduction Section -->
+        <section class="mb-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-4 border-l-4 border-blue-500 pl-3">Introduction</h3>
+            <p class="text-gray-600 leading-relaxed text-sm sm:text-base">
+                The internship provided me with an opportunity to apply theoretical knowledge of Machine Learning and Software Development to real-world applications. Over the course of two months, I worked on three distinct projects: 1. ECG Signal Analysis – focused on biomedical signal processing and arrhythmia detection. 2. Geology Department Project – data analysis and ML applied to geological datasets. 3. Expense Manager – a software project for financial record management. Each of these projects enhanced my technical skills while also improving problem-solving and research capabilities.
+            </p>
+        </section>
+
+        <!-- Work Done Section -->
+        <section class="mb-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-4 border-l-4 border-blue-500 pl-3">Work Done</h3>
+            <div class="space-y-6">
+                <!-- Project 1 -->
+                <div class="bg-gray-50 rounded-lg p-4 shadow-sm">
+                    <h4 class="text-xl font-semibold text-blue-600 mb-2">1. ECG Signal Analysis (Healthcare ML Project)</h4>
+                    <p class="text-gray-600 leading-relaxed text-sm">
+                        This project focused on the application of ML in healthcare. Using the MIT-BIH Arrhythmia Database, I developed a classification model to detect different types of cardiac arrhythmias from ECG signals. The work involved:
+                    </p>
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1 text-sm">
+                        <li>Signal pre-processing and noise reduction using digital filters.</li>
+                        <li>Feature extraction (time-domain and frequency-domain) from the pre-processed signals.</li>
+                        <li>Training a Support Vector Machine (SVM) classifier to identify Normal, Atrial Fibrillation, and other arrhythmia classes.</li>
+                        <li>Evaluating model performance using metrics like accuracy, precision, recall, and F1-score.</li>
+                    </ul>
+                    <p class="mt-4 text-sm font-medium text-gray-700">
+                        GitHub Repository: <a href="https://github.com/tea997/ECG_signal" target="_blank" class="text-blue-500 hover:text-blue-700 hover:underline">https://github.com/tea997/ECG_signal</a>
+                    </p>
+                </div>
+                <!-- Project 2 -->
+                <div class="bg-gray-50 rounded-lg p-4 shadow-sm">
+                    <h4 class="text-xl font-semibold text-blue-600 mb-2">2. Geology Department Project</h4>
+                    <p class="text-gray-600 leading-relaxed text-sm">
+                        I applied ML techniques to a geological dataset to analyze and predict rock properties. This project highlighted the versatility of ML in scientific research. My tasks included:
+                    </p>
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1 text-sm">
+                        <li>Data cleaning and handling missing values in a noisy, real-world dataset.</li>
+                        <li>Applying exploratory data analysis (EDA) to understand data distributions and correlations.</li>
+                        <li>Developing a regression model to predict a key geological parameter.</li>
+                        <li>Visualizing results to interpret the model’s predictions and insights.</li>
+                    </ul>
+                    <p class="mt-4 text-sm font-medium text-gray-700">
+                        GitHub Repository: <a href="https://github.com/tea997/geology1" target="_blank" class="text-blue-500 hover:text-blue-700 hover:underline">https://github.com/tea997/geology1</a>
+                    </p>
+                </div>
+                <!-- Project 3 -->
+                <div class="bg-gray-50 rounded-lg p-4 shadow-sm">
+                    <h4 class="text-xl font-semibold text-blue-600 mb-2">3. Expense Manager (Software Development Project)</h4>
+                    <p class="text-gray-600 leading-relaxed text-sm">
+                        As a practical software development project, I built a simple web-based Expense Manager tool. The goal was to create a user-friendly application for tracking daily expenses. The project utilized:
+                    </p>
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1 text-sm">
+                        <li>HTML for structuring the user interface.</li>
+                        <li>CSS for styling and visual appeal.</li>
+                        <li>JavaScript for dynamic functionality, including adding, deleting, and calculating expenses.</li>
+                    </ul>
+                    <p class="mt-4 text-sm font-medium text-gray-700">
+                        GitHub Repository: <a href="https://github.com/tea997/contribution_calculator" target="_blank" class="text-blue-500 hover:text-blue-700 hover:underline">https://github.com/tea997/contribution_calculator</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical & Soft Skills Section -->
+        <section class="mb-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-4 border-l-4 border-blue-500 pl-3">Skills Gained</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- Technical Skills -->
+                <div>
+                    <h4 class="text-xl font-semibold text-gray-700 mb-2">Technical Skills</h4>
+                    <p class="text-gray-600 leading-relaxed text-sm">
+                        - **Programming Languages:** Python, JavaScript, HTML, CSS.
+                        <br>
+                        - **Tools & Libraries:** NumPy, Pandas, Matplotlib, Scikit-Learn.
+                    </p>
+                </div>
+                <!-- Soft Skills -->
+                <div>
+                    <h4 class="text-xl font-semibold text-gray-700 mb-2">Soft Skills</h4>
+                    <p class="text-gray-600 leading-relaxed text-sm">
+                        Collaboration, problem-solving, documentation, and time management.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Outcomes Section -->
+        <section class="mb-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-4 border-l-4 border-blue-500 pl-3">Learning Outcomes</h3>
+            <ul class="list-disc list-inside text-gray-600 leading-relaxed space-y-2 text-sm sm:text-base">
+                <li>Learned the workflow of ML projects from dataset preprocessing to model evaluation.</li>
+                <li>Gained experience with noisy biomedical and geological datasets.</li>
+                <li>Strengthened fundamentals of regression, classification, and evaluation metrics.</li>
+                <li>Improved frontend development skills with the Expense Manager project.</li>
+            </ul>
+        </section>
+
+        <!-- Conclusion Section -->
+        <section class="mb-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-4 border-l-4 border-blue-500 pl-3">Conclusion</h3>
+            <p class="text-gray-600 leading-relaxed text-sm sm:text-base">
+                The internship was a valuable experience where I applied Machine Learning and Software Development skills to practical projects in healthcare, geology, and finance. The ECG project provided exposure to biomedical applications, the geology project introduced me to scientific research with ML, and the Expense Manager helped me build a practical software tool. Together, these projects gave me holistic learning and improved my readiness for future academic and industry challenges.
+            </p>
+        </section>
+
+        <!-- Future Scope Section -->
+        <section class="mb-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-4 border-l-4 border-blue-500 pl-3">Future Scope</h3>
+            <ul class="list-disc list-inside text-gray-600 leading-relaxed space-y-2 text-sm sm:text-base">
+                <li>Extend ECG analysis using deep learning models (CNNs, LSTMs).</li>
+                <li>Apply advanced ensemble methods for geological data analysis.</li>
+                <li>Expand the Expense Manager into a mobile/web application with cloud integration.</li>
+                <li>Deploy projects on cloud platforms for real-time usability.</li>
+            </ul>
+        </section>
+
+        <!-- References Section -->
+        <section>
+            <h3 class="text-2xl font-bold text-gray-800 mb-4 border-l-4 border-blue-500 pl-3">References</h3>
+            <ul class="list-disc list-inside text-gray-600 leading-relaxed space-y-2 text-sm sm:text-base">
+                <li>MIT-BIH Arrhythmia Database</li>
+                <li>Research papers on ECG and geological data applications in ML</li>
+                <li>Python documentation: NumPy, Pandas, Matplotlib, Scikit-Learn</li>
+                <li>Web technologies: JavaScript, HTML, CSS</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
